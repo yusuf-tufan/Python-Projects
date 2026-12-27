@@ -10,7 +10,7 @@ window.state('zoomed')
 window.configure(bg='light blue')
 window.resizable(False,True)
 #image
-img=Image.open('Weather_app/image_weather.png')
+img=Image.open('image_weather.png')
 resized=img.resize((1650,1000),Image.Resampling.LANCZOS)
 itk=ImageTk.PhotoImage(resized)
 lbl=Label(window,image=itk)
@@ -69,13 +69,13 @@ user_input=Entry(width=25,font=('Arial',15,'italic','bold'))
 user_input.place(x=660,y=65)
 
 #click button
-img_search=PhotoImage(file='Weather_app/search.png')
+img_search=PhotoImage(file='search.png')
 img_search=img_search.subsample(9,9)
 search_btn=Button(image=img_search,command=get_data)
 search_btn.place(x=950,y=65)
 
 #clear button
-img_clear=PhotoImage(file='Weather_app/delete.png')
+img_clear=PhotoImage(file='delete.png')
 img_clear=img_clear.subsample(37,37)
 clear_btn=Button(image=img_clear,command=clear_all,background='red')
 

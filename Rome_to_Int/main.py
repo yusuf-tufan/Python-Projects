@@ -30,11 +30,6 @@ def romanToInt():
 
 
 
-
-
-
-
-
 lbl_enter=Label(text='Enter Rome Number')
 lbl_enter.place(x=190,y=0)
 
